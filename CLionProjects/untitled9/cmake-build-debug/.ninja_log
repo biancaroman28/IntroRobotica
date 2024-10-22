@@ -1,0 +1,10 @@
+# ninja log v5
+8	1945	7233859489669282	CMakeFiles/untitled9.dir/poo_project/main.cpp.obj	cb2a577d0eb19c3c
+1	788	7233859280902789	CMakeFiles/untitled9.dir/main.cpp.obj	ea45fc9b9d228cc
+790	967	7233859282649299	untitled9.exe	ac97b19f25db63d0
+37	1781	7233860238398779	CMakeFiles/untitled9.dir/poo_project/headers/Personaj.cpp.obj	38df7d895d65b086
+20	1890	7233860239175834	CMakeFiles/untitled9.dir/poo_project/headers/Obiect.cpp.obj	a6e98463b663fd07
+29	2026	7233860241030873	CMakeFiles/untitled9.dir/poo_project/headers/Locatie.cpp.obj	4663a7ab7fe5f877
+9	2976	7233860250515820	CMakeFiles/untitled9.dir/poo_project/headers/Joc.cpp.obj	2ab18225859bc540
+1	281	7233860468246700	build.ninja	790dd882105bcddd
+7	492	7233860474759979	untitled9.exe	ea35a475ed98efd6
